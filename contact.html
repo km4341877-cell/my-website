@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>موقعي الشخصي</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <h1>موقعي</h1>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">عني</a></li>
+        <li><a href="skills.html">المهارات</a></li>
+        <li><a href="gallery.html">المعرض</a></li>
+        <li><a href="contact.html">تواصل</a></li>
+      </ul>
+    </nav>
+
+    <section id="contact">
+      <h2>تواصل معي</h2>
+      <p>أرسل لي رسالة عبر النموذج التالي:</p>
+      <form action="https://formspree.io/f/mldwkezg" method="POST">
+        <input type="text" name="name" placeholder="اسمك" required />
+        <input type="email" name="email" placeholder="بريدك الإلكتروني" required />
+        <textarea name="message" rows="4" placeholder="رسالتك" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+    </section>
+    
+    <footer>جميع الحقوق محفوظة © 2025</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
